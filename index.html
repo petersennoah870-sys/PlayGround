@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#07151a" />
+  <title>NEON COAST — Open District</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main id="game-shell">
+    <canvas id="game"></canvas>
+    <div class="vignette"></div>
+    <div class="grain"></div>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Neon Coast home"><span class="brand-mark">NC</span><span class="brand-word">NEON<span>COAST</span></span></a>
+      <div class="district"><i></i><span>VICE DISTRICT</span><b>18:42</b></div>
+      <button class="sound-button" id="sound-toggle" title="Toggle sound">♫ <span>SOUND ON</span></button>
+    </header>
+    <section class="mission-card" id="mission-card">
+      <div class="eyebrow"><span class="eyebrow-line"></span> STORY / 01 <span class="eyebrow-status">NEW OBJECTIVE</span></div>
+      <h1>AFTER<br /><em>HOURS</em></h1>
+      <p>Make it to the marina before the night slips away.</p>
+      <div class="objective"><span class="objective-icon">↗</span><span><small>OBJECTIVE</small><strong>Reach the marina</strong></span><b>1.2 KM</b></div>
+    </section>
+    <div class="right-stack">
+      <div class="minimap-wrap"><div class="map-label">VICE DISTRICT <span>● LIVE</span></div><canvas id="minimap" width="176" height="176"></canvas><div class="map-coords">OCEAN AVE <b>↓</b></div></div>
+      <div class="radio-card"><div class="radio-top"><span>NOW PLAYING</span><span class="equalizer"><i></i><i></i><i></i><i></i></span></div><b>Midnight City</b><small>THE GLASS HOUR <span>·</span> 98.4 FM</small></div>
+    </div>
+    <div class="bottom-left"><div class="wanted"><span>HEAT</span><div class="stars"><i></i><i></i><i></i><i></i><i></i></div></div><div class="health-row"><span>VITALS</span><div class="health-track"><i></i></div><b>100</b></div></div>
+    <div class="bottom-center" id="driving-hud"><div class="speed"><strong id="speed-value">000</strong><span>KM/H</span></div><div class="gear">D</div><div class="vehicle-name"><b>OCEANIC</b><span>SPORT / 2024</span></div></div>
+    <div class="prompt" id="prompt"><kbd>E</kbd><span>ENTER VEHICLE</span></div>
+    <div class="toast" id="toast">CHECKPOINT REACHED <b>+ $250</b></div>
+    <div class="controls-hint" id="controls-hint"><span>W A S D</span> MOVE <i></i><span>SHIFT</span> SPRINT <i></i><span>E</span> ENTER CAR</div>
+    <div class="start-screen" id="start-screen">
+      <div class="start-backdrop"></div>
+      <div class="start-content">
+        <div class="start-logo"><span>NEON</span><b>COAST</b><i>OPEN DISTRICT</i></div>
+        <div class="start-rule"></div>
+        <div class="start-kicker">A CITY THAT NEVER CLOCKS OUT</div>
+        <h2>YOUR NIGHT.<br /><em>YOUR RULES.</em></h2>
+        <p>Sunset fades. The streets are yours.</p>
+        <button id="start-button"><span>ENTER THE CITY</span><b>↗</b></button>
+        <div class="start-footer"><span>WASD TO MOVE <i>·</i> MOUSE TO LOOK</span><span>EXPERIENCE THE DISTRICT</span></div>
+      </div>
+      <div class="start-side-note">26° 07' N&nbsp; / &nbsp;80° 08' W</div>
+    </div>
+    <div class="loading" id="loading"><span class="loading-mark">NC</span><div class="loader-line"><i></i></div><small>BUILDING THE DISTRICT</small></div>
+    <div class="mobile-controls" id="mobile-controls"><div class="dpad"><button data-key="w">▲</button><div><button data-key="a">◀</button><button data-key="s">▼</button><button data-key="d">▶</button></div></div><div class="mobile-actions"><button data-action="sprint">RUN</button><button data-action="enter">E</button></div></div>
+  </main>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
